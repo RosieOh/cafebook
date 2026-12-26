@@ -1,0 +1,4 @@
+#!/usr/bin/env ruby
+require_relative "../lib/orderstat"
+
+exit Orderstat::CLI.new.run(ARGV)

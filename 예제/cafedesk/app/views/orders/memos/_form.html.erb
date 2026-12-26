@@ -1,0 +1,12 @@
+<%= form_with model: [ order, memo ], id: "new_memo" do |form| %>
+  <%= render "shared/errors", record: memo %>
+  <div class="field">
+    <%= form.label :title %>
+    <%= form.text_field :title, autofocus: local_assigns[:focus] %>
+  </div>
+  <div class="field">
+    <%= form.label :body %>
+    <%= form.text_area :body, rows: 3 %>
+  </div>
+  <%= form.submit "메모 남기기" %>
+<% end %>

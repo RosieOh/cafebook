@@ -1,0 +1,5 @@
+<h1>메모 고치기</h1>
+<%= turbo_frame_tag @memo do %>
+  <%= render "form", memo: @memo %>
+  <p><%= link_to "그만두기", @memo %></p>
+<% end %>

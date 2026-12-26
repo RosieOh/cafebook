@@ -1,0 +1,105 @@
+ko:
+  date:
+    formats:
+      default: "%Y-%m-%d"
+  time:
+    formats:
+      default: "%Y-%m-%d %H:%M:%S"
+      short: "%m-%d %H:%M"
+  support:
+    array:
+      words_connector: ", "
+      two_words_connector: ", "
+      last_word_connector: ", "
+  errors:
+    format: "%{attribute}: %{message}"
+    messages:
+      model_invalid: "저장할 수 없어요. %{errors}"
+      blank: "입력해 주세요"
+      required: "골라 주세요"
+      taken: "이미 쓰고 있는 값이에요"
+      invalid: "형식이 맞지 않아요"
+      inclusion: "고를 수 없는 값이에요"
+      confirmation: "서로 달라요"
+      too_long: "%{count}자까지 쓸 수 있어요"
+      too_short: "%{count}자 이상이어야 해요"
+      not_a_number: "숫자를 넣어 주세요"
+      not_an_integer: "정수를 넣어 주세요"
+      greater_than_or_equal_to: "%{count} 이상이어야 해요"
+  activerecord:
+    errors:
+      messages:
+        record_invalid: "저장할 수 없어요. %{errors}"
+        restrict_dependent_destroy:
+          has_one: "연결된 %{record} 기록이 있어서 지울 수 없어요"
+          has_many: "연결된 %{record} 기록이 있어서 지울 수 없어요"
+    models:
+      order: 주문
+      memo: 메모
+      setting: 설정
+      shop: 매장
+    attributes:
+      memo:
+        title: 제목
+        body: 내용
+        pinned: 맨 위에 고정
+        status: 처리 상태
+      order:
+        barista: 바리스타
+        category: 분류
+        external_id: 주문 번호
+        ordered_at: 주문 시각
+        wait_sec: 대기 시간
+        make_sec: 제조 시간
+        result: 결과
+      shop:
+        name: 이름
+        code: 코드
+        categories: 분류
+        baristas: 바리스타
+        users: 사용자
+      category:
+        shop: 매장
+        name: 이름
+        label: 화면 이름
+        orders: 주문
+      barista:
+        shop: 매장
+        name: 이름
+        orders: 주문
+      user:
+        shop: 매장
+        name: 이름
+        email_address: 이메일
+        password: 비밀번호
+        password_confirmation: 비밀번호 확인
+      setting:
+        shop: 매장
+        key: 항목
+        value: 값
+    enums:
+      memo:
+        status:
+          waiting: 처리 전
+          done: 처리함
+      order:
+        result:
+          served: 완성
+          cancelled: 취소
+  memos:
+    create:
+      saved: "메모를 저장했어요."
+    update:
+      saved: "메모를 고쳤어요."
+    destroy:
+      removed: "메모를 지웠어요."
+  settings:
+    update:
+      saved: "설정을 고쳤어요."
+  shops:
+    create:
+      opened: "%{name} 매장을 만들고 기본 설정을 채웠어요."
+  daily_stats:
+    create:
+      queued: "집계를 맡겼어요. 잠시 뒤 새로 고쳐 주세요."
+      bad_date: "날짜를 다시 골라 주세요."

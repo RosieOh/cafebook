@@ -1,0 +1,10 @@
+<%= turbo_frame_tag "kiosk_status" do %>
+  <% if @status.reachable? %>
+    <p>지금 만드는 중 <%= @status.active_orders %>건 · 기다리는 주문 <%= @status.waiting_orders %>건</p>
+  <% else %>
+    <p class="errors" role="status">
+      키오스크 서버 상태를 확인할 수 없어요. 아래 집계는 정상이에요.
+      <%= link_to "다시 확인", kiosk_status_path %>
+    </p>
+  <% end %>
+<% end %>

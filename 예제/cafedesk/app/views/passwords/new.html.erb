@@ -1,0 +1,8 @@
+<h1>비밀번호 다시 정하기</h1>
+<%= form_with url: passwords_path do |form| %>
+  <div class="field">
+    <%= form.label :email_address, "이메일" %>
+    <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username" %>
+  </div>
+  <%= form.submit "안내 메일 받기" %>
+<% end %>

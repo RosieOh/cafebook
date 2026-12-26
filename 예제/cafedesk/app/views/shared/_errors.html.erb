@@ -1,0 +1,10 @@
+<% if record.errors.any? %>
+  <div class="errors" role="alert">
+    <p><strong>저장하지 못했어요. <%= record.errors.count %>가지를 확인해 주세요.</strong></p>
+    <ul>
+      <% record.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+  </div>
+<% end %>

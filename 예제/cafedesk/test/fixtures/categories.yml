@@ -1,0 +1,19 @@
+coffee:
+  shop: seoul
+  name: coffee
+  label: 커피
+
+blended:
+  shop: seoul
+  name: blended
+  label: 블렌디드
+
+bakery:
+  shop: seoul
+  name: bakery
+  label: 베이커리
+
+busan_coffee:
+  shop: busan
+  name: coffee
+  label: 커피

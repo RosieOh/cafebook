@@ -1,0 +1,11 @@
+id,category,barista,ordered_at,wait_sec,make_sec,result
+1,coffee,minji,2026-12-01 09:01:10,12,185,served
+2,coffee,,2026-12-01 09:02:44,47,0,cancelled
+3,blended,jun,2026-12-01 09:03:05,5,320,served
+4,coffee,sora,2026-12-01 09:05:30,28,95,served
+5,blended,,2026-12-01 09:06:12,61,0,cancelled
+6,bakery,hana,2026-12-01 09:08:00,9,240,served
+7,coffee,minji,2026-12-01 09:10:21,33,410,served
+8,bakery,hana,2026-12-01 09:12:48,15,60,served
+9,coffee,,2026-12-01 09:13:02,90,0,cancelled
+10,blended,jun,2026-12-01 09:15:37,8,275,served

@@ -1,0 +1,14 @@
+<h1>주문 <%= @order.external_id %></h1>
+<p>
+  <%= l @order.ordered_at, format: :short %> · <%= @order.category.label %> ·
+  <%= @order.barista&.name || "배정 전" %> · <%= Order.enum_label(:result, @order.result) %>
+</p>
+
+<h2>메모</h2>
+<p id="memo_status" role="status" aria-live="polite"></p>
+<div id="memos">
+  <%= render partial: "memos/memo", collection: @order.memos.select(&:persisted?), as: :memo %>
+</div>
+<%= render "orders/memos/form", order: @order, memo: @memo, focus: @memo.errors.any? %>
+
+<p><%= link_to "목록", orders_path %></p>

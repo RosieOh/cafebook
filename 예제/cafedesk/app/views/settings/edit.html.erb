@@ -1,0 +1,10 @@
+<h1><%= @setting.key %> 고치기</h1>
+<%= form_with model: @setting do |form| %>
+  <%= render "shared/errors", record: @setting %>
+  <div class="field">
+    <%= form.label :value %>
+    <%= form.text_field :value %>
+  </div>
+  <%= form.submit "저장" %>
+<% end %>
+<p><%= link_to "목록", settings_path %></p>

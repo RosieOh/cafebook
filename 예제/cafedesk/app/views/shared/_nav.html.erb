@@ -1,0 +1,11 @@
+<% if authenticated? %>
+  <nav aria-label="주 메뉴">
+    <%= link_to "현황", root_path %>
+    <%= link_to "주문", orders_path %>
+    <%= link_to "메모", memos_path %>
+    <%= link_to "일별 집계", daily_stats_path %>
+    <%= link_to "설정", settings_path if current_user.can_manage? %>
+    <%= link_to "매장 추가", new_shop_path if current_user.admin? %>
+    <%= button_to "로그아웃 (#{current_user.name})", session_path, method: :delete %>
+  </nav>
+<% end %>

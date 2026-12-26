@@ -1,0 +1,11 @@
+# 로그, 임시 파일, 데이터베이스 파일, 비밀값은 저장소에 올리지 않는다
+/.bundle
+/log/*
+/tmp/*
+/storage/*
+!/log/.keep
+!/tmp/.keep
+!/storage/.keep
+/public/assets
+/config/*.key
+/.env*

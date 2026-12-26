@@ -1,0 +1,23 @@
+<%= form_with model: memo do |form| %>
+  <%= render "shared/errors", record: memo %>
+
+  <div class="field" data-controller="counter" data-counter-max-value="50">
+    <%= form.label :title %>
+    <%= form.text_field :title, required: true, aria: { describedby: "title_count" },
+          data: { counter_target: "input", action: "input->counter#update" } %>
+    <span id="title_count" data-counter-target="output">50자까지</span>
+  </div>
+  <div class="field">
+    <%= form.label :body %>
+    <%= form.text_area :body, rows: 5 %>
+  </div>
+  <div class="field">
+    <%= form.label :status %>
+    <%= form.select :status, Memo.statuses.keys.map { |value| [ Memo.enum_label(:status, value), value ] } %>
+  </div>
+  <div class="field check">
+    <%= form.check_box :pinned %>
+    <%= form.label :pinned %>
+  </div>
+  <%= form.submit "저장" %>
+<% end %>

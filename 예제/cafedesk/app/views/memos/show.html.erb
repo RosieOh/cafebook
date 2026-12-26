@@ -1,0 +1,5 @@
+<h1>메모 보기</h1>
+<%= render @memo %>
+
+<p><%= link_to "목록", memos_path %></p>
+<%= button_to "지우기", @memo, method: :delete, form: { data: { turbo_confirm: "정말 지울까요?" } } %>

@@ -1,0 +1,13 @@
+<h1>매장 추가</h1>
+<%= form_with model: @shop do |form| %>
+  <%= render "shared/errors", record: @shop %>
+  <div class="field">
+    <%= form.label :name %>
+    <%= form.text_field :name %>
+  </div>
+  <div class="field">
+    <%= form.label :code %>
+    <%= form.text_field :code %>
+  </div>
+  <%= form.submit "만들기" %>
+<% end %>

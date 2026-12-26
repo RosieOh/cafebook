@@ -1,0 +1,13 @@
+<h1>로그인</h1>
+<%= form_with url: session_path do |form| %>
+  <div class="field">
+    <%= form.label :email_address, "이메일" %>
+    <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username" %>
+  </div>
+  <div class="field">
+    <%= form.label :password, "비밀번호" %>
+    <%= form.password_field :password, required: true, autocomplete: "current-password", maxlength: 72 %>
+  </div>
+  <%= form.submit "로그인" %>
+<% end %>
+<p><%= link_to "비밀번호를 잊었어요", new_password_path %></p>

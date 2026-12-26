@@ -1,0 +1,25 @@
+served:
+  external_id: 9001
+  category: coffee
+  barista: minji
+  ordered_at: 2026-12-01 09:01:10 +09:00
+  wait_sec: 12
+  make_sec: 185
+  result: served
+
+cancelled:
+  external_id: 9002
+  category: coffee
+  ordered_at: 2026-12-01 09:02:44 +09:00
+  wait_sec: 47
+  make_sec: 0
+  result: cancelled
+
+busan:
+  external_id: 9003
+  category: busan_coffee
+  barista: haeun
+  ordered_at: 2026-12-01 10:00:00 +09:00
+  wait_sec: 5
+  make_sec: 60
+  result: served

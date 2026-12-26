@@ -1,0 +1,27 @@
+upstream cafedesk {
+  server 127.0.0.1:3977;
+}
+
+server {
+  listen 443 ssl;
+  server_name cafedesk.example.com;
+
+  ssl_certificate     /etc/nginx/certs/cafedesk.crt;
+  ssl_certificate_key /etc/nginx/certs/cafedesk.key;
+
+  root /srv/cafedesk/public;
+
+  # 이름에 지문이 붙은 파일이라 오래 저장해 두어도 안전하다
+  location /assets/ {
+    expires 1y;
+    add_header Cache-Control "public, immutable";
+  }
+
+  location / {
+    proxy_pass http://cafedesk;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    # 브라우저가 보낸 값은 버리고, 직접 연결해 온 주소만 적는다
+    proxy_set_header X-Forwarded-For $remote_addr;
+  }
+}

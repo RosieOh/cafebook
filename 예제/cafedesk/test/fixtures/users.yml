@@ -1,0 +1,22 @@
+<% password_digest = BCrypt::Password.create("password-123") %>
+
+minji:
+  shop: seoul
+  name: 민지
+  role: barista
+  email_address: minji@example.com
+  password_digest: <%= password_digest %>
+
+manager:
+  shop: seoul
+  name: 서울 관리자
+  role: manager
+  email_address: manager@example.com
+  password_digest: <%= password_digest %>
+
+admin:
+  shop: seoul
+  name: 전체 관리자
+  role: admin
+  email_address: admin@example.com
+  password_digest: <%= password_digest %>

@@ -1,0 +1,17 @@
+<h1><%= current_shop.name %> 설정</h1>
+<% if @settings.any? %>
+  <table>
+    <thead><tr><th>항목</th><th>값</th><th>고치기</th></tr></thead>
+    <tbody>
+      <% @settings.each do |setting| %>
+        <tr>
+          <td><%= setting.key %></td>
+          <td><%= setting.value %></td>
+          <td><%= link_to "고치기", edit_setting_path(setting), aria: { label: "#{setting.key} 고치기" } %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+<% else %>
+  <p>설정이 하나도 없어요.</p>
+<% end %>

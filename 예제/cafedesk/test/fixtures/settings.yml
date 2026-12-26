@@ -1,0 +1,9 @@
+seoul_open:
+  shop: seoul
+  key: open_at
+  value: "09:00"
+
+busan_open:
+  shop: busan
+  key: open_at
+  value: "10:00"

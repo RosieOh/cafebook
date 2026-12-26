@@ -1,0 +1,10 @@
+seoul:
+  shop: seoul
+  name: 주문 현황판
+  token_digest: <%= ApiToken.digest("test-token") %>
+
+revoked:
+  shop: seoul
+  name: 옛 현황판
+  token_digest: <%= ApiToken.digest("revoked-token") %>
+  revoked_at: 2026-12-01 00:00:00

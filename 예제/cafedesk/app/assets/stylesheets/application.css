@@ -1,0 +1,21 @@
+/* app/assets/stylesheets/application.css */
+body { margin: 0; font: 16px/1.6 "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color: #1e293b; background: #fdfaf6; }
+main { max-width: 56rem; margin: 0 auto; padding: 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: .75rem 1rem; background: #7c4a21; }
+nav a { color: #fff; }
+a { color: #7c4a21; }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: .5rem; border-bottom: 1px solid #e2e8f0; text-align: left; white-space: nowrap; }
+.field { margin: .75rem 0; }
+.field label { display: block; font-weight: 600; }
+.field.check label { display: inline; }
+input[type=text], input[type=email], input[type=password], textarea { width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; }
+button, input[type=submit] { padding: .5rem 1rem; font: inherit; color: #fff; background: #7c4a21; border: 0; border-radius: .375rem; cursor: pointer; }
+.memo { padding: .75rem 1rem; margin: .75rem 0; background: #fff; border: 1px solid #e2e8f0; border-radius: .5rem; }
+.memo h3 { margin: 0; }
+.badge { padding: .1rem .5rem; background: #e2e8f0; border-radius: 1rem; font-size: .875rem; }
+.flash { padding: .75rem 1rem; background: #d1fae5; border-radius: .375rem; }
+.flash.alert, .errors { padding: .75rem 1rem; color: #881337; background: #ffe4e6; border-radius: .375rem; }
+.over { color: #be123c; }

@@ -1,0 +1,6 @@
+coffee_day:
+  category: coffee
+  date: 2026-11-30
+  total: 3
+  cancelled: 1
+  make_sec: 500

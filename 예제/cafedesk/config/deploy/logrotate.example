@@ -1,0 +1,8 @@
+/srv/cafedesk/log/production.log {
+  daily
+  rotate 14
+  compress
+  missingok
+  notifempty
+  copytruncate
+}

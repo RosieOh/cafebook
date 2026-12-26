@@ -1,0 +1,4 @@
+<%= turbo_stream.append "memos", partial: "memos/memo", locals: { memo: @memo } %>
+<%= turbo_stream.replace "new_memo", partial: "orders/memos/form",
+      locals: { order: @order, memo: Memo.new, focus: true } %>
+<%= turbo_stream.update "memo_status", "메모를 저장했어요. 모두 #{@order.memos.count}개예요." %>
